@@ -1,0 +1,6 @@
+{
+  "name": "Ôn Thi Học Kì I - Địa Lí & Lịch Sử 10",
+  "description": "Ứng dụng trắc nghiệm ôn thi Học kì I môn Địa Lí 10 và Lịch Sử 10 kèm đề cương Notepad và xuất file HTML độc lập.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
